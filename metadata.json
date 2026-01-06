@@ -1,0 +1,8 @@
+{
+  "name": "Copy of 縣府點餐系統",
+  "description": "專為縣府同仁打造的優質點餐平台。搭載 AI 點餐顧問，為您提供最貼心的餐點建議。",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
